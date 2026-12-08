@@ -23,7 +23,7 @@
 #### Tasks that are performed by **AI**:
 > * Recognizing Speech, Decision Support, Assistance, Analyzing Data, Driving Vehicles, Translation and many more....
 
-#### ***Types of AI: Narrow AI vs. General AI
+#### Types of AI: Narrow AI vs. General AI
 
 * **Narrow AI:**
 	Also known as **Weak AI**. It is designed to perform specific task or set of tasks with high level proficiency. It is defined as "Narrow" due to the fact that it cannot learn, apply, create beyond it's programmed domain.
